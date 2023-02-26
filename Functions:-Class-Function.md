@@ -1,6 +1,6 @@
 # Class Function
 
-### Aliases: 
+### Aliases
 None
 
 ### Description
