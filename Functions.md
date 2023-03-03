@@ -10,8 +10,8 @@ Functions are a way to access any data parsed by Artemis in two forms: You can p
 ### Types of Functions
 
 We have two main types of functions at the moment:
-- Normal: Returns game (and system) related data (eg. `XP`, `LEVEL`)
-- Generic: These functions always have arguments which are then used to calculate new data (eg. `ADD`, `FORMAT`, `EQUALS`)
+- **Normal**: Returns game (and system) related data (eg. `XP`, `LEVEL`)
+- **Generic**: These functions always have arguments which are then used to calculate new data (eg. `ADD`, `FORMAT`, `EQUALS`)
 
 ## Function Usage - How do I use functions?
 
