@@ -38,10 +38,10 @@ A functions arguments can either be:
 
 #### Constant Expressions
 There are four types of constants:
-- String -> Must be wrapped in `"`: `"string"`
-- Integer -> `12`
-- Double (number with decimals) -> `12.1`
-- Boolean (true or false) -> `true`
+- **String** -> Must be wrapped in `"`: `"string"`
+- **Integer** -> `12`
+- **Double** (number with decimals) -> `12.1`
+- **Boolean** (true or false) -> `true`
 
 To use a constant expression, simply put it in a function's argument or in an expression context.
 
