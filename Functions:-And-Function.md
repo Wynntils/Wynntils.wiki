@@ -21,4 +21,6 @@ This function **requires** 2 arguments.
 
 ## Example
 
-`AND(FALSE;TRUE) -> FALSE`
+```
+AND(FALSE;TRUE) -> FALSE
+```
