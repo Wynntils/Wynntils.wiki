@@ -19,6 +19,13 @@ We have two main types of functions at the moment:
 
 **To calculate a function value with commands:** Use `/function test <string>`.
 
+#### Example
+
+To display a simple info, like your current speed, use: 
+
+- `{bps}` in an info box
+- `/function test {bps}`
+
 ## Function Syntax - How do I format functions?
 
 Function syntax slightly differs for functions with and without argument.
@@ -27,6 +34,16 @@ For functions to be evaluated, you need to be in a **expression context**. Other
 ```
 Not expression context {EXPRESSION_CONTEXT_CALL_FUNCTIONS_HERE} Not expression context
 ```
+
+#### Example
+
+To mix functions and strings together, follow the below example:
+
+```
+My speed is: {bps} m/s
+```
+
+This string will evaluate into `My speed is 12 m/s`, depending on your current speed.
 
 ### Function Argument Syntax
 
@@ -45,11 +62,21 @@ There are four types of constants:
 
 To use a constant expression, simply put it in a function's argument or in an expression context.
 
+#### Functions without arguments
+
 **Functions without any arguments** (either no argument supplied, or function does not have any arguments) can be called like:
 ```
 FUNCTION_NAME
 FUNCTION_NAME()
 ```
+
+##### Example
+```
+My speed is: {bps}
+My speed is: {bps()}
+```
+
+#### Functions with arguments
 
 **Functions with arguments** need to be called like:
 ```
@@ -93,6 +120,15 @@ FUNCTION_RETURNING_NUMBER_WITH_ARGUMENTS("argument"; 12):F2
 
 Strings submitted for function calculation (from now on, **templates**) are escaped and colored **before** calculating the function values itself. To color the output, you can use [Minecraft's coloring system](https://minecraft.fandom.com/wiki/Formatting_codes), with a small change: You can use `&` instead of the weird symbol Minecraft uses (`§`).
 
+#### Example
+```
+&5Mythic Dry Count: {dry_count}
+```
+
+### Newlines
+
+You can use `\n` to add a line break into a template. Adding `\n` will reset the color and format of the new line.
+
 ### Escaping
 
 If you tried to put a `{` or `}` in your template, and want it to display it as a string, you likely got an error. To solve this, you can escape any character with prefixing it with `\` (which would mean using `\{`).
@@ -100,7 +136,6 @@ If you tried to put a `{` or `}` in your template, and want it to display it as 
 #### Special Escape Cases
 
 There are a list of characters, where escaping will alter their value to some other character:
-- `\§` -> `&`
 - `\E` -> Emerald Symbol in Wynncraft
 - `\B` -> Emerald Block Symbol in Wynncraft
 - `\L` -> Liquid Emerald Symbol in Wynncraft
