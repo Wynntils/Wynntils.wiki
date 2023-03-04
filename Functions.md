@@ -85,6 +85,8 @@ FUNCTION_NAME(arg1; arg2; ...; argN)
 
 Each function argument has a type, which needs to match to the supplied argument. If a function does not require arguments, but there are optional ones, you either specify none (and follow the no argument syntax), or all.
 
+**The function argument delimiter is a semi-colon (`;`)**.
+
 You can use **functions as arguments** for functions:
 ```
 ROUND(FUNCTION_RETURNING_NUMBER; 2)
