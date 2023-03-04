@@ -131,7 +131,7 @@ You can use `\n` to add a line break into a template. Adding `\n` will reset the
 
 ### Escaping
 
-If you tried to put a `{` or `}` in your template, and want it to display it as a string, you likely got an error. To solve this, you can escape any character with prefixing it with `\` (which would mean using `\{`).
+If you tried to put a `{` or `}` in your template, and want it to display it as a string, you likely got an error. To solve this, you can escape any character with prefixing it with `\` (which would mean using `\{`). Similarly, if you want a real `&` sign, instead of a formatting code, use `\&`.
 
 #### Special Escape Cases
 
