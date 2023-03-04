@@ -17,8 +17,12 @@ This function **requires** 2 arguments.
 
 ## Schematics
 
-`DIVIDE(<dividend>; <divisor>) -> (Number)`
+```
+DIVIDE(<dividend>; <divisor>) -> (Number)
+```
 
 ## Example
 
-`DIVIDE(20;2) -> 10`
+```
+DIVIDE(20;2) -> 10
+```
