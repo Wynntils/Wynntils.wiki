@@ -21,4 +21,6 @@ This function **requires** 2 arguments.
 
 ## Example
 
-`ADD(2;8) -> 10`
+```
+ADD(2;8) -> 10
+```
