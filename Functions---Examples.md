@@ -5,10 +5,14 @@
 My current speed is {bps} m/s
 ```
 
+![image](https://user-images.githubusercontent.com/49001742/222897212-febd7d8c-0ad0-484e-9fdd-67115dc680c8.png)
+
 ### Current speed, no decimals
 ```
 My current speed is {bps:0} m/s
 ```
+
+![image](https://user-images.githubusercontent.com/49001742/222897219-2ccd2d5c-b437-496e-87e2-1c4243c11941.png)
 
 ### Current XP Progress, raw numbers:
 ```
