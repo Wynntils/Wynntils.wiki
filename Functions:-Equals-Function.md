@@ -6,7 +6,7 @@
 
 ## Description
 
-Returns true when 2 numbers are not the same
+Returns true when 2 numbers are the same
 
 ## Arguments
 
