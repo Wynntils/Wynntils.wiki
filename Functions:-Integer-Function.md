@@ -23,5 +23,5 @@ INTEGER(<value>) -> (Number)
 ## Example
 
 ```
-INTEGER(3.333333) -> 6
+INTEGER(3.333333) -> 3
 ```
