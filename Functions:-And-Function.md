@@ -17,7 +17,9 @@ This function **requires** 2 arguments.
 
 ## Schematics
 
-`AND(<first>; <second>) -> (Boolean)`
+```
+AND(<first>; <second>) -> (Boolean)
+```
 
 ## Example
 
