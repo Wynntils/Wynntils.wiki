@@ -17,7 +17,9 @@ This function **requires** 2 arguments.
 
 ## Schematics
 
-`ADD(<first>; <second>) -> (Number)`
+```
+ADD(<first>; <second>) -> (Number)
+```
 
 ## Example
 
