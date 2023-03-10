@@ -6,23 +6,20 @@ None
 
 ## Description
 
-Returns the sum of 2 values.
+Returns the sum of values.
 
 ## Arguments
 
-This function **requires** 2 arguments.
-
-- first (Number) -> The first number to be added.
-- second (Number) -> The second number to be added.
+This function has **_infinite_** amount of arguments.
 
 ## Schematics
 
-```
-ADD(<first>; <second>) -> (Number)
+```js
+ADD(List<Number>) → (Double)
 ```
 
 ## Example
 
-```
-ADD(2;8) -> 10
+```js
+ADD(2;8) → 10
 ```

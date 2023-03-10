@@ -1,17 +1,28 @@
-# Class Function
+# Class function
 
-### Aliases
+## Aliases
+
 None
 
-### Description
-The function returns the name of the current class.
+## Description
 
-### Arguments
-This function's arguments **are optional**.
-- **uppercase** (Boolean) -> If `true`, the value of the function is shown with uppercase characters.
-- **showReskinnedName** (Boolean) -> If `true`, and the current character is a reskinned version, the function will return the reskinned name. Use this argument to disable reskinned character type names.
+Returns your current character class.
 
-### Schematics
+## Arguments
+
+This function has 2 _optional_ arguments.
+
+- uppercase(Boolean) → Whether the returned value should be all in uppercase. **Default: false**
+- showReskinnedName(Boolean) → Whether the returned value should represend reskinned class name instead. **Default: false**
+
+## Schematics
+
+```js
+CLASS(<uppercase>;<showReskinnedName>) → (String)
 ```
-class(<uppercase>; <showReskinnedName>) -> (String)
+
+## Example
+
+```js
+Class → "shaman"
 ```

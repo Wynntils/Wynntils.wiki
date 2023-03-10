@@ -10,20 +10,20 @@ Based on condition, returns the first values if comparison is true, otherwise re
 
 ## Arguments
 
-This function **requires** 3 arguments.
+This function has 3 **required** arguments.
 
-- condition (Boolean) -> The condition to be met.
-- iftrue (Number) -> The value which will be returned when the condition is true.
-- iffalse (Number) -> The value which will be returned when the condition is false.
+- condition (Boolean) → The condition to be met.
+- ifTrue (Number) → The value which will be returned when the condition is true.
+- ifFalse (Number) → The value which will be returned when the condition is false.
 
 ## Schematics
 
-```
-IF_NUMBER(<condition>; <iftrue>; <iffalse>) -> (Number)
+```js
+IF_NUMBER(<condition>; <ifTrue>; <ifFalse>) → (Number)
 ```
 
 ## Example
 
-```
-IF_NUMBER(TRUE;10;0) -> 10
+```js
+IF_NUMBER(TRUE;10;0) → 10
 ```

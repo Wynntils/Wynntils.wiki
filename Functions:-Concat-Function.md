@@ -6,23 +6,20 @@ None
 
 ## Description
 
-Concatenates two strings together.
+Returns the concatenation of strings.
 
 ## Arguments
 
-This function **requires** 2 arguments.
-
-- first (String) -> The first string to be concatenated.
-- second (String) -> The second string to be concatenated.
+This function has **_infinite_** amount of arguments.
 
 ## Schematics
 
-```
-CONCAT(<first>; <second>) -> (String)
+```js
+CONCAT(List<String>) → (String)
 ```
 
 ## Example
 
-```
-CONCAT("test";" string") -> "test string"
+```js
+CONCAT("Hello ";"World";"!") → "Hello World!"
 ```

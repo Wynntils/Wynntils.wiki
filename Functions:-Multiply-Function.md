@@ -6,23 +6,20 @@
 
 ## Description
 
-Returns the product of 2 values.
+Returns the product of values.
 
 ## Arguments
 
-This function **requires** 2 arguments.
-
-- first (Number) -> The number which is multiplied.
-- second (Number) -> The number will multiply.
+This function has **_infinite_** amount of arguments.
 
 ## Schematics
 
-```
-MULTIPLY(<first>; <second>) -> (Number)
+```js
+MULTIPLY(List<Number>) → (Double)
 ```
 
 ## Example
 
-```
-MULTIPLY(5;3) -> 15
+```js
+MULTIPLY(5;3) → 15
 ```

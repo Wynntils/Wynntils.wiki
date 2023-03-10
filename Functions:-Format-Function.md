@@ -10,18 +10,18 @@ Returns the a number converted into string.
 
 ## Arguments
 
-This function **requires** 1 arguments.
+This function has 1 **requires** argument.
 
-- value (Number) -> The number to be converted into a string.
+- value (Number) → The number to be converted into a string.
 
 ## Schematics
 
-```
-FORMAT(<value>) -> (String)
+```js
+FORMAT(<value>) → (String)
 ```
 
 ## Example
 
-```
-FORMAT(1.2354) -> "1"
+```js
+FORMAT(1.2354) → "1"
 ```

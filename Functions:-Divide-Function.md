@@ -6,23 +6,23 @@
 
 ## Description
 
-Returns the quotient of 2 values with no reminders.
+Returns the quotient of 2 values.
 
 ## Arguments
 
-This function **requires** 2 arguments.
+This function has 2 **required** arguments.
 
-- dividend (Number) -> The number which is divided.
-- divisor (Number) -> The number will divide.
+- dividend (Number) → The number which is divided.
+- divisor (Number) → The number will divide.
 
 ## Schematics
 
-```
-DIVIDE(<dividend>; <divisor>) -> (Number)
+```js
+DIVIDE(<dividend>; <divisor>) → (Double)
 ```
 
 ## Example
 
-```
-DIVIDE(20;2) -> 10
+```js
+DIVIDE(20;2) → 10
 ```

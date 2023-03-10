@@ -2,26 +2,26 @@
 
 ## Aliases
 
-None
+- INT
 
 ## Description
 
-Returns a value converted to an integer.
+Returns a value converted into an integer.
 
 ## Arguments
 
-This function **requires** 1 value.
+This function has 1 **required** argument.
 
-- value (Number) -> The number to be converted into an integer.
+- value (Number) → The number to be converted into an integer.
 
 ## Schematics
 
-```
-INTEGER(<value>) -> (Number)
+```js
+INTEGER(<value>) → (Integer)
 ```
 
 ## Example
 
-```
-INTEGER(3.333333) -> 3
+```js
+INTEGER(3.333333) → 3
 ```

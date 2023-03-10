@@ -10,19 +10,19 @@ Returns true when 2 numbers are not the same
 
 ## Arguments
 
-This function **requires** 2 arguments.
+This function has 2 **required** arguments.
 
-- first (Number) -> The first number.
-- second (Number) -> The second number.
+- first (Number) → The first number.
+- second (Number) → The second number.
 
 ## Schematics
 
-```
-NOT_EQUALS(<first>; <second>) -> (Boolean)
+```js
+NOT_EQUALS(<first>; <second>) → (Boolean)
 ```
 
 ## Example
 
-```
-NOT_EQUALS(1;2) -> TRUE
+```js
+NOT_EQUALS(1;2) → TRUE
 ```

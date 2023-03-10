@@ -10,18 +10,18 @@ Returns the square root of a value.
 
 ## Arguments
 
-This function **requires** 1 value.
+This function has 1 **required** argument.
 
-- value (Number) -> The number of the root.
+- value (Number) → The number of the root.
 
 ## Schematics
 
-```
-SQUARE_ROOT(<value>) -> (Number)
+```js
+SQUARE_ROOT(<value>) → (Double)
 ```
 
 ## Example
 
-```
-SQUARE_ROOT(16) -> 2
+```js
+SQUARE_ROOT(16) → 2
 ```

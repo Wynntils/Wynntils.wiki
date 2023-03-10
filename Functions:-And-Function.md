@@ -6,23 +6,20 @@ None
 
 ## Description
 
-Returns true when 2 conditions are true.
+Returns true when all conditions are true.
 
 ## Arguments
 
-This function **requires** 2 arguments.
-
-- first (Boolean) -> The first boolean.
-- second (Boolean) -> The second boolean.
+This function has **_infinite_** amount of arguments.
 
 ## Schematics
 
-```
-AND(<first>; <second>) -> (Boolean)
+```js
+AND(List<Boolean>) → (Boolean)
 ```
 
 ## Example
 
-```
-AND(FALSE;TRUE) -> FALSE
+```js
+AND(FALSE;TRUE) → FALSE
 ```

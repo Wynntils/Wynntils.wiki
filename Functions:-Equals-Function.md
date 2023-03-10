@@ -10,19 +10,19 @@ Returns true when 2 numbers are the same
 
 ## Arguments
 
-This function **requires** 2 arguments.
+This function has 2 **required** arguments.
 
-- first (Number) -> The first number.
-- second (Number) -> The second number.
+- first (Number) → The first number.
+- second (Number) → The second number.
 
 ## Schematics
 
-```
-EQUALS(<first>; <second>) -> (Boolean)
+```js
+EQUALS(<first>; <second>) → (Boolean)
 ```
 
 ## Example
 
-```
-EQUALS(8;13) -> FALSE
+```js
+EQUALS(8;13) → FALSE
 ```
