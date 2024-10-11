@@ -1,4 +1,4 @@
-Welcome to the Artemis project wiki!
+Welcome to the Wynntils project wiki!
 
 ### Developer resources
 
