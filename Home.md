@@ -2,7 +2,7 @@ Welcome to the Wynntils project wiki!
 
 ### Developer resources
 
-* [[Terms and nomenclature]]
+* [[Terms and Nomenclature]]
 * [[Class and package structure]]
 * [[High level architecture and design for Artemis]]
 
