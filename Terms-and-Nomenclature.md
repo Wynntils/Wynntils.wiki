@@ -124,7 +124,7 @@ Please try to stick to these words when talking about these concepts, and conver
   about. In other words, this is a "misc" category, where everything consumers need
   that is neither a manager, handler or manager can be placed.
 
-* **Social** - A common name to refers to the two kinds player groups supported in Wynncraft (Friends, Parties and Guilds).
+* **Social** - A common name to refers to the three kinds player groups supported in Wynncraft (Friends, Parties and Guilds).
 
 * **Splash** - The funny or profound line of text that is showed randomly on the Wynntils main screen.
 
