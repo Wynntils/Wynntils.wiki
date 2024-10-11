@@ -2,5 +2,29 @@ Some words are used in Wynntils with a very specialized meaning. Most of them ma
 
 Please try to stick to these words when talking about these concepts, and conversely, try to avoid using these words if talking about something else.
 
+* **Component** - A core building block of Wynntils. It could be any of a Handler, Manager, Model or Service.
+
+* **Handler** - Handlers span the bridge between Minecraft and Wynncraft. They manage a certain
+  aspect of Minecraft functionality, and with some Wynncraft knowledge, they distribute
+  the MC content to the actual Wynncraft models. A handler is needed when there is not a
+  clear 1-to-1 relationship between Minecraft components and models.
+
 * **Location** - An (x, y, z) triple, with integer terms, typically used to describe a block coordinate (cf. Position).
+
+* **Manager** - Managers constitute the core functionality of Wynntils. They provide the framework
+  of the entire mod, but does not have any knowledge about Wynncraft specific details
+  nor any specialized services.
+
+* **Model** - Models are our representation of the Wynncraft world, game state and Wynncraft
+  metadata. In general, any non-trivial interesting aspect of Wynncraft that is
+  provided through vanilla Minecraft elements, should be parsed and provided by
+  a Model.
+
 * **Position** - An (x, y, z) triple, with real-valued (non-integer) terms, typically used to describe the whereabouts of an entity (cf. Location).
+
+* **Service** - Services provide support to consumers for anything that is not specifically
+  related to the Wynncraft model, either since it is an external service
+  (3rd party library, or system/environment interaction), or since it is something
+  that we augment the Wynncraft world with, but the Wynncraft servers has no knowledge
+  about. In other words, this is a "misc" category, where everything consumers need
+  that is neither a manager, handler or manager can be placed.
