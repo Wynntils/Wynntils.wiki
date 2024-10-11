@@ -23,9 +23,13 @@ Please try to stick to these words when talking about these concepts, and conver
 
 * **Component** - A core building block of Wynntils. It could be any of a Handler, Manager, Model or Service.
 
+* **Config** - Config is a Persisted (see this) annotation that will make a field persistent over restarts. Fields annotated with `@Config` will show up in the Settings GUI, where they can be modified by the user. 
+
 * **Consumer** - Consumers uses our Components to provide actual gameplay benefits to the users. They make up the user-visible part of the mod, and consists of Commands, Features, Functions, Overlays and Screens.
 
 * **Container** - A Container is any vanilla GUI that shows a container interface. Containers in Wynncraft can be either pure GUIs (like the various Trade Market Containers), or a "real" container (such as a loot chest).
+
+* **CustomBar** - A CustomBar (or CustomBarOverlay) is a fully customizable progress bar Overlay, in contrast to the GameBarOverlays which are more or less hard-coded by Wynntils.
 
 * **Embellishment** - (for Features) Functionality that provides just cosmetic flair.
 
@@ -41,6 +45,8 @@ Please try to stick to these words when talking about these concepts, and conver
 
 * **Gear** - Gear refers to a subset of WynnItems that can be worn (armor) or wielded (weapons) by the player. A build consists of a full combination of Gear.
 
+* **Guide** - Guides are Wynntils way of presenting all known Wynncraft items of a certain kind.
+
 * **GuiItem** - A GuiItem is a high-level representation of certain Container GUIs, which you cannot take out from the GUI, e.g. the items representing individual servers in the lobby compass menu (cf. GameItem).
 
 * **Hades** - The internal name of our server that tracks the location of other players that have opted to share their location.
@@ -49,6 +55,8 @@ Please try to stick to these words when talking about these concepts, and conver
   aspect of Minecraft functionality, and with some Wynncraft knowledge, they distribute
   the MC content to the actual Wynncraft models. A handler is needed when there is not a
   clear 1-to-1 relationship between Minecraft components and models.
+
+* **InfoBox** - An InfoBox (or InfoBoxOverlay) is a fully customizable Overlay that can display a text, with Function evaluation.
 
 * **Ingredient** - Ingredients are, next to Gear, one of the major open sets of WynnItems.
 
@@ -97,6 +105,8 @@ Please try to stick to these words when talking about these concepts, and conver
 
 * **Overlay** - A GUI element that can be put on top of the normal vanilla gameplay screen.
 
+* **Persisted** - Persisted is the top-level interface for our Config and Storage types. Fields marked with a Persisted annotation will have their value stored on disk, and reloaded at startup.
+
 * **Position** - An (x, y, z) triple, with real-valued (non-integer) terms, typically used to describe the whereabouts of an entity (cf. Location).
 
 * **Property** - A Java system property of the form `-Dwynntils.<ownerManagerName>.<propertyPath>`, used for more esoteric tweaking or debugging.
@@ -124,6 +134,8 @@ Please try to stick to these words when talking about these concepts, and conver
 
 * **StatusEffect** - Effects that are currently applied to the player. StatusEffects have a name, a modifier and a remaining time.
 
+* **Storage** - Storage is a Persisted (see this) annotation that will make a field persistent over restarts. Fields annotated with `@Storage` will not show up in the Settings GUI, and are not supposed to be modified by the user. Instead, this is used for Wynntils to keep track of essential data.
+
 * **StyledText** - The Wynntils internal representation of formatted Minecraft strings. It should be used instead of the vanilla Component in all internal Wynntils usage, since it has a more stable and reliable API for our needs.
 
 * **Token** - A Token is a special item that are sometimes needed to make progress in e.g. quests and dungeons, and that is tracked by Wynntils.
@@ -131,6 +143,10 @@ Please try to stick to these words when talking about these concepts, and conver
 * **Transcription** - A method to convert from one writing system to another, particularly from the Wynnic or Gavellian alphabets.
 
 * **Translation** - A way to translate the English texts to other natural languages (cf. Transcription).
+
+* **Upfixer** - An Upfixer is a class responsible for converting Persisted data from an older form to a newer one. Whenever the on-disk format changes for a Config or Storage, a corresponding Upfixer is needed to convert the user's data in the most compatible way.
+
+* **UrlId** - All specific URLs that point to resources that Wynntils need will have an UrlId assigned. These are read from a special file tha can be easily updated, in case these URLs needs to be changed.
 
 * **WynnItem** - A WynnItem is a representation of the aspects of an in-game item that is relevant for gameplay, e.g. a weapon with its various stats. A WynnItem does not per se know anything about the underlying ItemStack that is used to represent it (cf. Item, GameItem, GuiItem). WynnItems consists of two large and open sets: Gear and Ingredients, and several smaller and closed sets such as Materials, Potions, Powders, etc.
 
