@@ -35,7 +35,7 @@ Please try to stick to these words when talking about these concepts, and conver
 
 * **Event** - A subtype of the NeoForged bus Event class, which is used primarily to communicate between mixins and the rest of the mod, but also sometimes from Components such as Models or Managers.
 
-* **Extension** - A Mixin Extention is an interface that is used when enhancing a vanilla class with additional Wynntils functionality.
+* **Extension** - A Mixin Extension is an interface that is used when enhancing a vanilla class with additional Wynntils functionality.
 
 * **Feature** - A single, modular feature that Wynntils provides that can be enabled or disabled. 
 
