@@ -2,7 +2,11 @@ Some words are used in Wynntils with a very specialized meaning. Most of them ma
 
 Please try to stick to these words when talking about these concepts, and conversely, try to avoid using these words if talking about something else.
 
+* **Accessor** - An Accessor is a minimal Mixin that just provides access to an otherwise non-reachable vanilla field.
+
 * **ActionBar** - Refers to the vanilla GUI text element set by GameInfo updates.
+
+* **Athena** - The internal name of our server that provides Wynntils account login, personalized cosmetics and other functionality.
 
 * **Command** - Adds a client-side Minecraft chat command.
 
@@ -16,6 +20,8 @@ Please try to stick to these words when talking about these concepts, and conver
 
 * **Event** - A subtype of the NeoForged bus Event class, which is used primarily to communicate between mixins and the rest of the mod, but also sometimes from Components such as Models or Managers.
 
+* **Extension** - A Mixin Extention is an interface that is used when enhancing a vanilla class with additional Wynntils functionality.
+
 * **Feature** - A single, modular feature that Wynntils provides that can be enabled or disabled. 
 
 * **Function** - A class implementing functions that can be used in e.g. overlays.
@@ -24,6 +30,8 @@ Please try to stick to these words when talking about these concepts, and conver
 
 * **GuiItem** - A GuiItem is a high-level representation of certain Container GUIs, which you cannot take out from the GUI, e.g. the items representing individual servers in the lobby compass menu (cf. GameItem).
 
+* **Hades** - The internal name of our server that tracks the location of other players that have opted to share their location.
+
 * **Handler** - Handlers span the bridge between Minecraft and Wynncraft. They manage a certain
   aspect of Minecraft functionality, and with some Wynncraft knowledge, they distribute
   the MC content to the actual Wynncraft models. A handler is needed when there is not a
@@ -31,15 +39,35 @@ Please try to stick to these words when talking about these concepts, and conver
 
 * **Item** - An Item just refers to the vanilla core item functionality, typically represented by an ItemStack in the code (cf. WynnItem).
 
+* **ItemRecord** - A method for storing information of certain WynnItems in your possession.
+
 * **KeyBind** - Binding a specific key press to Wynntils functionality, with the key visible in Vanilla key settings.
 
 * **Label** - A Label is a text display, like a name tag, that appears in the Wyncraft world. 
 
 * **Location** - An (x, y, z) triple, with integer terms, typically used to describe a block coordinate (cf. Position).
 
+* **LootrunPath** - A path through the world as recorded in Wynntils. Do not confuse this with the Wynncraft Lootrun mechanics.
+
 * **Manager** - Managers constitute the core functionality of Wynntils. They provide the framework
   of the entire mod, but does not have any knowledge about Wynncraft specific details
   nor any specialized services.
+
+* **MapArea** - A MapFeature providing an area, that is a polygon.
+
+* **MapAttributes** - Aspects of a MapFeature that affect how it is represented on the map, such as name, icon or visibility at different zoom levels.
+
+* **MapCategory** - A systematic way to allow MapFeatures to inherit MapAttributes, based on a namespace, with names such as `wynntils:service:merchant:tool`.
+
+* **MapData** - A systematic way to represent all information that is relevant to display on a map. (As of the time of writing, this is not yet in use.)
+
+* **MapFeature** - A MapLocation, MapPath or MapArea, belonging to a MapCategory providing MapAttributes.
+
+* **MapLocation** - A MapFeature providing a single, specific Location (see this).
+
+* **MapPath** - A MapFeature providing a path, that is a line segment (cf. LootrunPath).
+
+* **Mixin** - A Mixin will be injected into a vanilla class to override or extend functionality. Mixins should normally send an event in response to the code reaching an injection point.
 
 * **Model** - Models are our representation of the Wynncraft world, game state and Wynncraft
   metadata. In general, any non-trivial interesting aspect of Wynncraft that is
@@ -69,7 +97,14 @@ Please try to stick to these words when talking about these concepts, and conver
 
 * **Social** - A common name to refers to the two kinds player groups supported in Wynncraft (Parties and Guilds).
 
+* **Splash** - The funny or profound line of text that is showed randomly on the Wynntils main screen.
+
+* **Statistics** - Collected data about the Wynncraft gameplay that is administered by the StatisticsService.
+
 * **StyledText** - The Wynntils internal representation of formatted Minecraft strings. It should be used instead of the vanilla Component in all internal Wynntils usage, since it has a more stable and reliable API for our needs.
 
-* **WynnItem** - A WynnItem is a representation of the aspects of an in-game item that is relevant for gameplay, e.g. a weapon with its various stats. A WynnItem does not per se know anything about the underlying ItemStack that is used to represent it (cf. Item, GameItem, GuiItem).
+* **Transcription** - A method to convert from one writing system to another, particularly from the Wynnic or Gavellian alphabets.
 
+* **Translation** - A way to translate the English texts to other natural languages (cf. Transcription).
+
+* **WynnItem** - A WynnItem is a representation of the aspects of an in-game item that is relevant for gameplay, e.g. a weapon with its various stats. A WynnItem does not per se know anything about the underlying ItemStack that is used to represent it (cf. Item, GameItem, GuiItem).
