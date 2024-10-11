@@ -2,7 +2,15 @@ Some words are used in Wynntils with a very specialized meaning. Most of them ma
 
 Please try to stick to these words when talking about these concepts, and conversely, try to avoid using these words if talking about something else.
 
+* **Command** - Adds a client-side Minecraft chat command.
+
 * **Component** - A core building block of Wynntils. It could be any of a Handler, Manager, Model or Service.
+
+* **Consumer** - Consumers uses our Components to provide actual gameplay benefits to the users. They make up the user-visible part of the mod, and consists of Commands, Features, Functions, Overlays and Screens.
+
+* **Feature** - A single, modular feature that Wynntils provides that can be enabled or disabled. 
+
+* **Function** - A class implementing functions that can be used in e.g. overlays.
 
 * **Handler** - Handlers span the bridge between Minecraft and Wynncraft. They manage a certain
   aspect of Minecraft functionality, and with some Wynncraft knowledge, they distribute
@@ -20,7 +28,11 @@ Please try to stick to these words when talking about these concepts, and conver
   provided through vanilla Minecraft elements, should be parsed and provided by
   a Model.
 
+* **Overlay** - A GUI element that can be put on top of the normal vanilla gameplay screen.
+
 * **Position** - An (x, y, z) triple, with real-valued (non-integer) terms, typically used to describe the whereabouts of an entity (cf. Location).
+
+* **Screen** - A GUI screen that hides the normal vanilla gameplay screen.
 
 * **Service** - Services provide support to consumers for anything that is not specifically
   related to the Wynncraft model, either since it is an external service
@@ -28,3 +40,5 @@ Please try to stick to these words when talking about these concepts, and conver
   that we augment the Wynncraft world with, but the Wynncraft servers has no knowledge
   about. In other words, this is a "misc" category, where everything consumers need
   that is neither a manager, handler or manager can be placed.
+
+
