@@ -8,6 +8,7 @@ Please try to stick to these words when talking about these concepts, and conver
 
 * **Consumer** - Consumers uses our Components to provide actual gameplay benefits to the users. They make up the user-visible part of the mod, and consists of Commands, Features, Functions, Overlays and Screens.
 
+* **Event** - A subtype of the NeoForged bus Event class, which is used primarily to communicate between mixins and the rest of the mod, but also sometimes from Components such as Models or Managers.
 * **Feature** - A single, modular feature that Wynntils provides that can be enabled or disabled. 
 
 * **Function** - A class implementing functions that can be used in e.g. overlays.
@@ -16,6 +17,8 @@ Please try to stick to these words when talking about these concepts, and conver
   aspect of Minecraft functionality, and with some Wynncraft knowledge, they distribute
   the MC content to the actual Wynncraft models. A handler is needed when there is not a
   clear 1-to-1 relationship between Minecraft components and models.
+
+* **KeyBind** - Binding a specific key press to Wynntils functionality, with the key visible in Vanilla key settings.
 
 * **Location** - An (x, y, z) triple, with integer terms, typically used to describe a block coordinate (cf. Position).
 
@@ -28,9 +31,13 @@ Please try to stick to these words when talking about these concepts, and conver
   provided through vanilla Minecraft elements, should be parsed and provided by
   a Model.
 
+* **Notification** - A short message, channeled through the NotificationManager, and typically displayed in the Notification overlay for a brief moment.
+
 * **Overlay** - A GUI element that can be put on top of the normal vanilla gameplay screen.
 
 * **Position** - An (x, y, z) triple, with real-valued (non-integer) terms, typically used to describe the whereabouts of an entity (cf. Location).
+
+* **Property** - A Java system property of the form `-Dwynntils.<ownerManagerName>.<propertyPath>`, used for more esoteric tweaking or debugging.
 
 * **Screen** - A GUI screen that hides the normal vanilla gameplay screen.
 
@@ -41,4 +48,4 @@ Please try to stick to these words when talking about these concepts, and conver
   about. In other words, this is a "misc" category, where everything consumers need
   that is neither a manager, handler or manager can be placed.
 
-
+* **StyledText** - The Wynntils internal representation of formatted Minecraft strings. It should be used instead of the vanilla Component in all internal Wynntils usage, since it has a more stable and reliable API for our needs.
