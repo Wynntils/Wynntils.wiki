@@ -26,7 +26,7 @@ POI providers have been upgraded to support areas and paths but existing provide
 
 ### Categories
 
-Now you can group your custom waypoints into categories and define the default appearance for individual categories. See [[Categories]] for more information.
+Now you can group your custom waypoints into categories and define the default appearance for individual categories. See [[MapData: Categories]] for more information.
 
 ### Local & Remote Providers
 
