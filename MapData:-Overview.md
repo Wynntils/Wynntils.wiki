@@ -30,12 +30,12 @@ Now you can group your custom waypoints into categories and define the default a
 
 ### Local & Remote Providers
 
-POI Providers have been upgraded to now support areas and paths as well as waypoints. See [[Providers]] for more information.
+POI Providers have been upgraded to now support areas and paths as well as waypoints. See [[MapData: Providers]] for more information.
 
 ### Map Paths
 
-Lootrun paths have been migrated to the new map system as Map Paths. These paths can feature custom textures for their in-world paths and as they come from providers they will remain loaded until the provider is disabled. See [[Map Paths]] for more information.
+Lootrun paths have been migrated to the new map system as Map Paths. These paths can feature custom textures for their in-world paths and as they come from providers they will remain loaded until the provider is disabled. See [[MapData: Map Paths]] for more information.
 
 ### Upgraded Waypoints
 
-Waypoints are no longer just limited to built-in icons and a name, now you can categorize them and provide your own textures or give them no texture at all. See [[Waypoints]] for more information.
+Waypoints are no longer just limited to built-in icons and a name, now you can categorize them and provide your own textures or give them no texture at all. See [[MapData: Waypoints]] for more information.
