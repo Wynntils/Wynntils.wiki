@@ -16,7 +16,7 @@ Wynntils automatically converts lootrun paths in `wynntils/lootruns` into local 
 
 After a successful conversion, Wynntils moves the original file to `wynntils/lootruns/migrated`. Files that couldn't be converted stay in `wynntils/lootruns`. A valid route needs at least two recorded points.
 
-See [[Providers]] for how to enable providers.
+See [[MapData: Providers]] for how to enable providers.
 
 # Creating Paths
 
